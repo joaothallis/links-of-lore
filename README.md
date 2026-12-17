@@ -165,6 +165,11 @@
 - [x] [A Deep Dive Into Kubernetes Schema Validation](https://www.datree.io/resources/kubernetes-schema-validation)
 - [x] [THE ILLUSTRATED CHILDREN’S GUIDE TO KUBERNETES](https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/)
 
+## Process Compose
+
+- [x] [Process Compose](https://f1bonacc1.github.io/process-compose/)
+    - [x] [Quick Start - Process Compose](https://f1bonacc1.github.io/process-compose/intro/)
+
 ## OpenTelemetry
 
 ### Messaging Systems
