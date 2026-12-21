@@ -170,6 +170,7 @@
 
 - [x] [Process Compose](https://f1bonacc1.github.io/process-compose/)
     - [x] [Quick Start - Process Compose](https://f1bonacc1.github.io/process-compose/intro/)
+    - [x] [Interactive Processes Are Here 🎉 (v1.85.0) - Process Compose](https://f1bonacc1.github.io/process-compose/blog/interactive-processes-are-here--v1850/)
 - [x] [Improve your Dev Stack with process-compose](https://meijer.works/articles/improve-your-dev-stack-with-process-compose/)
 
 ## OpenTelemetry
