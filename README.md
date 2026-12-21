@@ -147,6 +147,7 @@
 - [x] [Signing Git Commits with SSH Keys](https://blog.dbrgn.ch/2021/11/16/git-ssh-signatures/)
 - [x] [Keeping CLAUDE.md out of shared Git repos](https://andyjakubowski.com/engineering/keeping-claude-md-out-of-shared-git-repos)
 - [x] [Git Worktree Tutorial: Multiple Working Trees Made Simple](https://www.datacamp.com/tutorial/git-worktree-tutorial)
+- [x] [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ## SSH
 
