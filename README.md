@@ -86,6 +86,10 @@
 - [x] [Configure GitHub on Termux](https://site.thiskurt.me/post/configuregithubontermux/)
 - [x] [How to Install Gemini CLI in Termux on Android](https://www.learntermux.tech/2025/10/how-to-install-gemini-cli-in-termux.html)
 
+## Google Cloud
+
+- [x] [Install the Google Cloud CLI](https://docs.cloud.google.com/sdk/docs/install-sdk)
+
 ## Programming Languages
 
 ### Python
@@ -274,6 +278,7 @@
 ## Terraform
 
 - [x] [Introduction to Terraform](https://developer.hashicorp.com/terraform/intro)
+- [x] [Get Started - Google Cloud](https://developer.hashicorp.com/terraform/tutorials/gcp-get-started)
 
 ### PlantUML
 
