@@ -96,6 +96,8 @@
 
 ## Programming Languages
 
+- [x] [Bits, Bytes, and the dreaded little-endian](https://edil.com.br/blog/bits-bytes-and-the-dreaded-little-endian)
+
 ### Python
 
 - [x] [Introduction to Flaky Tests by Example](https://aveuiller.github.io/introduction_to_flaky_tests_by_example.html)
