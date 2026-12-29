@@ -392,6 +392,10 @@
 - [x] [405 Method Not Allowed - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/405)
 - [x] [406 Not Acceptable - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/406)
 
+## Email
+
+- [x] [Dealing With Mandrill Soft Bounces](https://stackoverflow.com/questions/32968641/dealing-with-mandrill-soft-bounces)
+
 ## Globalization
 
 - [x] [Standard locale names](https://learn.microsoft.com/en-us/globalization/locale/standard-locale-names)
