@@ -395,6 +395,7 @@
 ## Email
 
 - [x] [Dealing With Mandrill Soft Bounces](https://stackoverflow.com/questions/32968641/dealing-with-mandrill-soft-bounces)
+- [x] [Get list of bounced emails, Mandrill](https://stackoverflow.com/questions/32718669/get-list-of-bounced-emails-mandrill)
 
 ## Globalization
 
