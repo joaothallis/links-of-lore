@@ -1,5 +1,7 @@
 # Links of Lore
 
+Run `python add_link.py URL` to choose a section and record reading progress. Install the packages in `requirements.txt` first.
+
 ## AI
 
 - [x] [The Developer's Guide to Focus in the Age of AI Distraction](https://dev.to/teamcamp/the-developers-guide-to-focus-in-the-age-of-ai-distraction-3k18)
