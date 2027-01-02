@@ -131,6 +131,10 @@
 - [x] [Tags](https://docs.sentry.io/platforms/elixir/enriching-events/tags/)
 - [x] [Context](https://docs.sentry.io/platforms/elixir/enriching-events/context/)
 
+### Erlang
+
+- [x] [Deep Diving Into the Erlang Scheduler | AppSignal Blog](https://blog.appsignal.com/2024/04/23/deep-diving-into-the-erlang-scheduler.html)
+
 ### JavaScript
 
 #### Libraries
