@@ -22,7 +22,7 @@ class TestFetchTitle(unittest.TestCase):
         url = "http://example.com"
         title = fetch_title(url)
         self.assertEqual(title, "Test Title")
-        mock_get.assert_called_once_with(url)
+        mock_get.assert_called_once_with(url, timeout=15)
 
     @patch('requests.get')
     def test_fetch_title_no_title(self, mock_get):
@@ -35,7 +35,7 @@ class TestFetchTitle(unittest.TestCase):
         url = "http://example.com"
         title = fetch_title(url)
         self.assertEqual(title, "") # BeautifulSoup returns empty string if no title
-        mock_get.assert_called_once_with(url)
+        mock_get.assert_called_once_with(url, timeout=15)
 
     @patch('requests.get')
     def test_fetch_title_http_error(self, mock_get):
@@ -48,7 +48,7 @@ class TestFetchTitle(unittest.TestCase):
         title = fetch_title(url)
         self.assertIn("Error fetching title", title)
         self.assertIn("404 Not Found", title)
-        mock_get.assert_called_once_with(url)
+        mock_get.assert_called_once_with(url, timeout=15)
 
     @patch('requests.get')
     def test_fetch_title_connection_error(self, mock_get):
@@ -59,7 +59,7 @@ class TestFetchTitle(unittest.TestCase):
         title = fetch_title(url)
         self.assertIn("Error fetching title", title)
         self.assertIn("DNS lookup failed", title)
-        mock_get.assert_called_once_with(url)
+        mock_get.assert_called_once_with(url, timeout=15)
 
 if __name__ == '__main__':
     unittest.main()
